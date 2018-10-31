@@ -7,6 +7,9 @@ Add appropriate using statements at the top of the source code file:
 
 * OvaryVisWebApp Startup.cs
   * using Microsoft.Azure.ServiceBus;
+* OvaryVisWebApp HomeController.cs
+  * using Microsoft.Azure.ServiceBus;
+  * using System.Text;
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
@@ -32,7 +35,7 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
   * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
   * "AzureServiceBusQueueName": "dimsubmission"
 
-Note: You only need this change if you want to run your Azure Function on your local PC 
+_Note: You only need this change if you want to run your Azure Function on your local PC _
 
 ## Running OvaryVisWebApp on your PC: Exception the argument namespaceConnectionString is null
 
@@ -41,14 +44,14 @@ Note: You only need this change if you want to run your Azure Function on your l
   * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
   * "QueueName": "dimsubmission"
 
-Note: You only need this change if you want to run your Azure Function on your local PC 
+_Note: You only need this change if you want to run your Azure Function on your local PC_ 
 
 ## Publishing Azure Function App fails: File cannot be overwritten as being used by a process
 
 * Stop your Azure Function App before publishing by running the following command from the Portal as described in the article:
   * az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis 
 
-Note: Sometimes you need to wait for a while before attempting to publish again.
+_Note: Sometimes you need to wait for a while before attempting to publish again._
 
  
 
