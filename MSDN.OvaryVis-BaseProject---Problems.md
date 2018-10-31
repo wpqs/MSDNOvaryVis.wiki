@@ -6,7 +6,8 @@ The following problems have been report by people building the MSDN.OvaryVis Bas
 ### FIX
 Add appropriate using statements at the top of the source code file:
 * Startup.cs:  
-  * using Microsoft.EntityFrameworkCore; 
+  * using Microsoft.EntityFrameworkCore;
+  * using OvaryVisWebApp.Data; 
 * ApplicationDbContext.cs: 
   * using Microsoft.EntityFrameworkCore;
   * using OvaryVisWebApp.Models;
