@@ -3,11 +3,19 @@ The following problems have been report by people building the MSDN.OvaryVis Bas
 
 ## Project doesn't build, redlines appear under statements in the source code
 
+### FIX
+Add appropriate using statements at the top of the source code file:
 * Startup.cs: UseSqlServer in services.AddDbContext line 
-  * at the top of the file add **using Microsoft.EntityFrameworkCore;** 
+  * using Microsoft.EntityFrameworkCore; 
+* ApplicationDbContext.cs: public virtual DbSet<OvaryVis> lines
+  * using Microsoft.EntityFrameworkCore;
+  * using Microsoft.EntityFrameworkCore;
+
+Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem 
 
 ## Creating Azure Resources: Can't find SQL Server Firewall Blade
 
+### FIX
 1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
 2. Select the SQL Server you created (msdnovaryvisdbsvr) to open its overview blade
 3. Click 'Show Firewall Settings' to open the 'Firewalls and Virtual Networks' blade
