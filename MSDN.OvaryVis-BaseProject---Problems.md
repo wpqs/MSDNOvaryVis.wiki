@@ -5,13 +5,13 @@ The following problems have been report by people building the MSDN.OvaryVis Bas
 
 ### FIX
 Add appropriate using statements at the top of the source code file:
-* Startup.cs: UseSqlServer in services.AddDbContext line 
+* Startup.cs:  
   * using Microsoft.EntityFrameworkCore; 
-* ApplicationDbContext.cs: public virtual DbSet<OvaryVis> lines
+* ApplicationDbContext.cs: 
   * using Microsoft.EntityFrameworkCore;
   * using Microsoft.EntityFrameworkCore;
 
-Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem 
+_Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
 ## Creating Azure Resources: Can't find SQL Server Firewall Blade
 
