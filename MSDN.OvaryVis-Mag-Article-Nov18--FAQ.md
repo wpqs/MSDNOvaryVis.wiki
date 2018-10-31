@@ -26,10 +26,9 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 ## Building Azure Function App Warning message: Cannot find AzureWebJobsServiceBus in local.settings.json
 
 ### FIX
-* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade 
-
-    "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
-    "AzureServiceBusQueueName": "dimsubmission"
+* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
+  * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
+  * "AzureServiceBusQueueName": "dimsubmission"
 
 Note: You only need this change if you want to run your Azure Function on your local PC 
 
