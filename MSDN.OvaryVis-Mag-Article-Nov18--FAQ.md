@@ -10,6 +10,10 @@ Add appropriate using statements at the top of the source code file:
 * OvaryVisWebApp HomeController.cs
   * using Microsoft.Azure.ServiceBus;
   * using System.Text;
+* OvaryVisFnApp OvaryVisSubmitProc.cs
+  * using Microsoft.EntityFrameworkCore;
+  * using Microsoft.Extensions.Configuration;
+  * using System.Threading.Tasks;
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
