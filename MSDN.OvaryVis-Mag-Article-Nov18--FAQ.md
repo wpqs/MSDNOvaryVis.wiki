@@ -47,7 +47,7 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
   * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
   * "AzureServiceBusQueueName": "dimsubmission"
 
-_Note: You only need this change if you want to run your Azure Function on your local PC _
+_Note: You only need this change if you want to run your Azure Function on your local PC_
 
 ## Running OvaryVisWebApp on your PC: Exception the argument namespaceConnectionString is null
 
