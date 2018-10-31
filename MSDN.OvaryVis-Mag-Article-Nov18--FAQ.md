@@ -1,6 +1,6 @@
 The following problems have been report by people building the MSDN.OvaryVis Mag Article Nov18 Project:
 
-## Project doesn't build, redlines appear under statements in the source code
+## Project doesn't build: redlines appear under statements in the source code
 
 ### FIX
 Add appropriate using statements at the top of the source code file:
@@ -16,6 +16,14 @@ Add appropriate using statements at the top of the source code file:
   * using System.Threading.Tasks;
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
+
+## OvaryVisFnApp Project doesn't build: AddEnvironmentVariables() not a method of ConfigurationBuilder
+
+### FIX
+
+1. Open Package Manager Console
+2. Install-Package Microsoft.Extensions.Configuration -version 2.1.1 -project OvaryVisFnApp
+2. Install-Package Microsoft.Extensions.Configuration.EnvironmentalVariables -version 2.1.1 -project OvaryVisFnApp 
 
 ## Creating Azure Resources: Can't find Service Bus Shared Access Policy Blade
 
