@@ -17,7 +17,7 @@ Add appropriate using statements at the top of the source code file:
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
-## OvaryVisFnApp Project doesn't build: AddEnvironmentVariables() not a method of ConfigurationBuilder
+## OvaryVisFnApp Project doesn't build: AddEnvironmentVariables not a method of ConfigurationBuilder
 
 ### FIX
 
