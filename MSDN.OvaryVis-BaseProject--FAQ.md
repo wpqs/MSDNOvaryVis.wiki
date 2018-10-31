@@ -25,6 +25,6 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 3. Click 'Show Firewall Settings' to open the 'Firewalls and Virtual Networks' blade
 4. The IP address of your PC is shown near the top of the page 
 
-  
+
  
   
