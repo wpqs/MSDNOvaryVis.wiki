@@ -4,7 +4,7 @@ The following problems have been report by people building the MSDN.OvaryVis Bas
 ## Project doesn't build, redlines appear under statements in the source code
 
 * Startup.cs: UseSqlServer in services.AddDbContext line 
-  * at the top of the file add using Microsoft.EntityFrameworkCore; 
+  * at the top of the file add *using Microsoft.EntityFrameworkCore;* 
 
 ## Creating Azure Resources: Can't find SQL Server Firewall Blade
 
