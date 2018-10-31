@@ -4,4 +4,15 @@ The following problems have been report by people building the MSDN.OvaryVis Bas
 ## Project doesn't build, redlines appear under statements in the source code
 
 * Startup.cs: UseSqlServer in services.AddDbContext line 
-  * add using Microsoft.EntityFrameworkCore; at the top of the file 
+  * add using Microsoft.EntityFrameworkCore; at the top of the file
+
+## Creating Azure Resources: Can't find SQL Server Firewall Blade
+
+1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
+2. Select the SQL Server you created (msdnovaryvisdbsvr) to open its overview blade
+3. Click 'Show Firewall Settings' to open the 'Firewalls and Virtual Networks' blade
+4. The IP address of your PC is shown near the top of the page 
+
+  
+ 
+  
