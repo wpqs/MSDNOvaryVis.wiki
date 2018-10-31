@@ -17,4 +17,7 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 4. Click 'RootManageSharedAccessKey' in the list to open a further page 
 5. Click the copy symbol next to 'Primary Connection String' and then paste the value as needed 
 
+## Creating Azure Function OvaryVisSubmitProc: An additional parameter appears in the function Run() signature
 
+### FIX
+* Nothing to worry about. You are just using a later version of the tooling
