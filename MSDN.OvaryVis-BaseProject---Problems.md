@@ -9,7 +9,7 @@ Add appropriate using statements at the top of the source code file:
   * using Microsoft.EntityFrameworkCore; 
 * ApplicationDbContext.cs: 
   * using Microsoft.EntityFrameworkCore;
-  * using Microsoft.EntityFrameworkCore;
+  * using OvaryVisWebApp.Models;
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
