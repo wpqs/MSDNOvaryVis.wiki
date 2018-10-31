@@ -5,6 +5,8 @@ The following problems have been report by people building the MSDN.OvaryVis Mag
 ### FIX
 Add appropriate using statements at the top of the source code file:
 
+* OvaryVisWebApp Startup.cs
+  * using Microsoft.Azure.ServiceBus;
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
@@ -29,6 +31,15 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 * Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
   * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
   * "AzureServiceBusQueueName": "dimsubmission"
+
+Note: You only need this change if you want to run your Azure Function on your local PC 
+
+## Running OvaryVisWebApp on your PC: Exception the argument namespaceConnectionString is null
+
+### FIX
+* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
+  * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
+  * "QueueName": "dimsubmission"
 
 Note: You only need this change if you want to run your Azure Function on your local PC 
 
