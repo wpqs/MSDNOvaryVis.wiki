@@ -1,0 +1,20 @@
+The following problems have been report by people building the MSDN.OvaryVis Mag Article Nov18 Project:
+
+## Project doesn't build, redlines appear under statements in the source code
+
+### FIX
+Add appropriate using statements at the top of the source code file:
+
+
+_Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
+
+## Creating Azure Resources: Can't find Service Bus Shared Access Policy Blade
+
+### FIX
+1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
+2. Select the Service Bus Namespace you created (MSDNOvaryVisSBQ) to open its overview blade
+3. Click 'Shared Access Policies' in the left hand vertical menu to open the blade
+4. Click 'RootManageSharedAccessKey' in the list to open a further page 
+5. Click the copy symbol next to 'Primary Connection String' and then paste the value as needed 
+
+
