@@ -22,23 +22,12 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 ### FIX
 
 1. Open Package Manager Console
-2. Install-Package Microsoft.Extensions.Configuration -version 2.1.1 -project OvaryVisFnApp
 2. Install-Package Microsoft.Extensions.Configuration.EnvironmentalVariables -version 2.1.1 -project OvaryVisFnApp 
-
-## Creating Azure Resources: Can't find Service Bus Shared Access Policy Blade
-
-### FIX
-1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
-2. Select the Service Bus Namespace you created (MSDNOvaryVisSBQ) to open its overview blade
-3. Click 'Shared Access Policies' in the left hand vertical menu to open the blade
-4. Click 'RootManageSharedAccessKey' in the list to open a further page 
-5. Click the copy symbol next to 'Primary Connection String' and then paste the value as needed 
 
 ## Creating Azure Function OvaryVisSubmitProc: An additional parameter appears in the function Run() signature
 
 ### FIX
 * Nothing to worry about. You are just using a later version of the tooling
-
 
 ## Building Azure Function App Warning message: Cannot find AzureWebJobsServiceBus in local.settings.json
 
@@ -65,6 +54,25 @@ _Note: You only need this change if you want to run your Azure Function on your 
 
 _Note: Sometimes you need to wait for a while before attempting to publish again._
 
+## Creating Azure Resources: Can't find Service Bus Shared Access Policy Blade
+
+### FIX
+1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
+2. Select the Service Bus Namespace you created (MSDNOvaryVisSBQ) to open its overview blade
+3. Click 'Shared Access Policies' in the left hand vertical menu to open the blade
+4. Click 'RootManageSharedAccessKey' in the list to open a further page 
+5. Click the copy symbol next to 'Primary Connection String' and then paste the value as needed 
+
+## Publishing the Azure Function App: Dialog box appears prompting you to update to the latest runtime
+
+### FIX
+
+* Click YES to upgrade to the latest version of the runtime ~1
+
+## Testing the Azure Function App from Azure Portal: When you press run the Status code isn't 202 - Accepted  
+
+### FIX
  
+* See [Azure Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Runtime-Issues)
 
 
