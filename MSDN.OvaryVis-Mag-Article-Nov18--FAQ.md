@@ -62,9 +62,10 @@ _Note: Further details given in [Azure Functions Runtime Issues](https://github.
 
 
 ## Testing the Azure Function App from Azure Portal
-### When you press run the Status code isn't 202 - Accepted
-### When you press run nothing appears in the log window
-### When you press run the log window reports an exception due to missing a dependency - System.ComponentModel.Annotation v4.2.0.0  
+### Unexpected behaviour when you press Run
+* the Status code isn't 202 - Accepted
+* nothing appears in the log window
+* log window reports an exception due to missing a dependency: System.ComponentModel.Annotation v4.2.0.0  
 
 ### FIX
  
