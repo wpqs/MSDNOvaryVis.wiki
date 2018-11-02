@@ -73,18 +73,18 @@ _Note: Sometimes you need to wait for a while before attempting to publish again
 
 ### FIX
  
-* See [Azure Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Runtime-Issues)
+* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
 
 
 ## Testing the Azure Function App from Azure Portal: When you press run nothing appears in the log window 
 
 ### FIX
  
-* See [Azure Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Runtime-Issues)
+* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
 
 ## Testing the Azure Function App from Azure Portal: When you press run the log window reports an exception due to missing a dependency - System.ComponentModel.Annotation v4.2.0.0  
 
 ### FIX
  
-* See [Azure Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Runtime-Issues)
+* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
 
