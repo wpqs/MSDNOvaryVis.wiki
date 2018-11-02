@@ -62,26 +62,13 @@ _Note: Further details given in [Azure Functions Runtime Issues](https://github.
 
 
 ## Testing the Azure Function App from Azure Portal
-### When you press run the Status code isn't 202 - Accepted  
-
-### FIX
- 
-* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
-
-
-### When you press run nothing appears in the log window 
-
-### FIX
- 
-* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
-
-## Testing the Azure Function App from Azure Portal
+### When you press run the Status code isn't 202 - Accepted
+### When you press run nothing appears in the log window
 ### When you press run the log window reports an exception due to missing a dependency - System.ComponentModel.Annotation v4.2.0.0  
 
 ### FIX
  
 * See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
-
 
 ## Running OvaryVisWebApp on your PC
 ### Exception the argument namespaceConnectionString is null
