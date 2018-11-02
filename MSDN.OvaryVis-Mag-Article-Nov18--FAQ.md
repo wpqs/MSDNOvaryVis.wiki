@@ -44,14 +44,6 @@ _Note: You only need this change if you want to run your Azure Function on your 
 
 _Note: You only need this change if you want to run your Azure Function on your local PC_ 
 
-## Publishing Azure Function App fails
-### File cannot be overwritten as being used by a process
-
-* Stop your Azure Function App before publishing by running the following command from the Portal as described in the article:
-  * az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis 
-
-_Note: Sometimes you need to wait for a while before attempting to publish again._
-
 ## Creating Azure Resources
 ### Can't find Service Bus Shared Access Policy Blade
 
@@ -63,6 +55,13 @@ _Note: Sometimes you need to wait for a while before attempting to publish again
 5. Click the copy symbol next to 'Primary Connection String' and then paste the value as needed 
 
 ## Publishing the Azure Function App
+### File cannot be overwritten as being used by a process
+
+* Stop your Azure Function App before publishing by running the following command from the Portal as described in the article:
+  * az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis 
+
+_Note: Sometimes you need to wait for a while before attempting to publish again._
+
 ### Dialog box appears prompting you to update to the latest runtime
 
 ### FIX
