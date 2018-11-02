@@ -34,16 +34,6 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 
 _Note: You only need this change if you want to run your Azure Function on your local PC_
 
-## Running OvaryVisWebApp on your PC
-### Exception the argument namespaceConnectionString is null
-
-### FIX
-* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
-  * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
-  * "QueueName": "dimsubmission"
-
-_Note: You only need this change if you want to run your Azure Function on your local PC_ 
-
 ## Creating Azure Resources
 ### Can't find Service Bus Shared Access Policy Blade
 
@@ -91,4 +81,15 @@ _Note: Further details given in [Azure Functions Runtime Issues](https://github.
 ### FIX
  
 * See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Function-Runtime-Issues)
+
+
+## Running OvaryVisWebApp on your PC
+### Exception the argument namespaceConnectionString is null
+
+### FIX
+* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
+  * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
+  * "QueueName": "dimsubmission"
+
+_Note: You only need this change if you want to run your Azure Function on your local PC_ 
 
