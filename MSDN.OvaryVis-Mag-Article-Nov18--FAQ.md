@@ -1,4 +1,4 @@
-The following problems have been report by people building the MSDN.OvaryVis Mag Article Nov18 Project:
+You might encounter the following problems when building the MSDN.OvaryVis Mag Article Nov18 Solution:
 
 ## Project build errors or warnings
 ### Redlines appear under statements in the source code
