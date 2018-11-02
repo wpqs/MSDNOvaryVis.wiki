@@ -1,7 +1,8 @@
 The following problems have been report by people building the MSDN.OvaryVis BaseProject:
 
 
-## Project doesn't build, redlines appear under statements in the source code
+## Project doesn't build
+### Redlines appear under statements in the source code
 
 ### FIX
 Add appropriate using statements at the top of the source code file:
@@ -17,7 +18,8 @@ Add appropriate using statements at the top of the source code file:
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
-## Creating Azure Resources: Can't find SQL Server Firewall Blade
+## Creating Azure Resources
+### Can't find SQL Server Firewall Blade
 
 ### FIX
 1. In Azure Portal's search bar type the name of resource group you created (resMSDNOvaryVis) to open your Resource Group Blade
