@@ -1,6 +1,7 @@
 The following problems have been report by people building the MSDN.OvaryVis Mag Article Nov18 Project:
 
-## Project doesn't build: redlines appear under statements in the source code
+## Project doesn't build
+### Redlines appear under statements in the source code
 
 ### FIX
 Add appropriate using statements at the top of the source code file:
