@@ -1,4 +1,4 @@
-#Visual Studio and tool version Details
+# Visual Studio and tool version details
 
 ### Versions used during creation of the articles
 
