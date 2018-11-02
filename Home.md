@@ -2,12 +2,12 @@
 
 This is where you will find additional information about the projects described in the following MSDN Magazine articles by Will Stott.
 
-## Frequently Asked Questions
+## Problems you may encounter
 * MSDN.OvaryVis-BaseProject
-  * [FAQ](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-BaseProject--FAQ)
+  * [Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-BaseProject-Problems)
 * MSDN.OvaryVis Mag Article Nov18
-  * [FAQ](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18--FAQ)
+  * [Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Problems)
 * MSDN.OvaryVis Mag Article Dec18
-  * [FAQ](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Dec18--FAQ)
+  * [Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Dec18-Problems)
 
 
