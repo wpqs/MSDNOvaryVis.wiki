@@ -58,7 +58,7 @@ _Note: Sometimes you need to wait for a while before attempting to publish again
 
 * Click YES to upgrade to the latest version of the runtime ~1
 
-_Note: Further details given in [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)_
+_Note: Further details given in [Azure Function Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)_
 
 
 ## Testing the Azure Function App from Azure Portal
@@ -69,7 +69,7 @@ _Note: Further details given in [Azure Functions Runtime Issues](https://github.
 
 ### FIX
  
-* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Nov18-Azure-Functions-Runtime-Issues)
+* See [Azure Functions Runtime Issues]https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)
 
 ## Running OvaryVisWebApp on your PC
 ### Exception the argument namespaceConnectionString is null
