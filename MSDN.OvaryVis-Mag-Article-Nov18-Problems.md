@@ -69,7 +69,7 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
 
 ### FIX
  
-* See [Azure Functions Runtime Issues]https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)
+* See [Azure Functions Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)
 
 ## Running OvaryVisWebApp on your PC
 ### Exception the argument namespaceConnectionString is null
