@@ -4,7 +4,7 @@ This is where you will find additional information about the projects described 
 
 ## Details of tools and packages used in the Solutions
 * [Visual Studio tooling](https://github.com/wpqs/MSDNOvaryVis/wiki/Visual-Studio-Tooling)
-* [Packages used in Solutions](https://github.com/wpqs/MSDNOvaryVis/wiki/Packages-Used-In-Solutions)
+* [Packages used in Solutions](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Package-Dependency-Issues#project-files)
 ## Specific problems you may encounter
 * MSDN.OvaryVis Mag Article Dec18
   * [Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Dec18-Problems)
