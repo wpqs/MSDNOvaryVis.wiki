@@ -1,6 +1,6 @@
 # Visual Studio and tool version details
 
-### Versions used during creation of the articles
+## Versions used during creation of the articles
 
 * Microsoft Visual Studio Enterprise 2017 Version 15.7.1
 * VisualStudio.15.Release/15.7.1+27703.2000
@@ -17,7 +17,8 @@
 * NuGet Package Manager   4.6.0
 * SQL Server Data Tools   15.1.61804.210
 
-### Version subsequently used for rebuilding the Solutions - 2 Oct 2018 (latest VS update applied)
+## Version subsequently used for rebuilding the Solutions
+###2 Oct 2018 (latest VS update applied)
 
 * Microsoft Visual Studio Enterprise 2017 Version 15.8.8
 * VisualStudio.15.Release/15.8.8+28010.2048
