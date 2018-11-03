@@ -77,9 +77,28 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
 ### ArgumentException: Value for the connection string parameter name 'MMM' was not found.
 
 ### FIX
-* Add the following to local.settings.json as additional items in the Values section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
-  * "AzureWebJobsServiceBus": "MMM",
+* Add the following to the OvaryVisFnApp's appsettingss.json as an addition AzureWebJobsServiceBus section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
+  * "Connection": "MMM",
   * "QueueName": "dimsubmission"
+
+
+```
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=(localdb)\\mssqllocaldb;Database=Msdn.OvaryVisDb;Trusted_Connection=True;MultipleActiveResultSets=true"
+  },
+  "OvaryVisServiceBus": {
+    "Connection": "MMM",
+    "QueueName": "dimsubmission"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
+```
 
 _Note: You only need this change if you want to run your Azure Function on your local PC_ 
 
