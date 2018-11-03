@@ -28,11 +28,20 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 ### Cannot find AzureWebJobsServiceBus in local.settings.json
 
 ### FIX
-* Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
-  * "AzureWebJobsServiceBus": "Endpoint=sb://msdnovaryvis.servicebus.windows.net/; SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=CCC",
-  * "AzureServiceBusQueueName": "dimsubmission"
-
-_Note: You only need this change if you want to run your Azure Function on your local PC_
+* Add the following to the OvaryVisWebApp's localsettings.json additional items in the Values section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see below):
+```
+{
+    "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "DefaultEndpointsProtocol=https;AccountName=msdnovaryvisstorageac;AccountKey=FFF;BlobEndpoint=https://msdnovaryvisstorageac.blob.core.windows.net/;TableEndpoint=https://msdnovaryvisstorageac.table.core.windows.net/;QueueEndpoint=https://msdnovaryvisstorageac.queue.core.windows.net/;FileEndpoint=https://msdnovaryvisstorageac.file.core.windows.net/",
+    "AzureWebJobsDashboard": "DefaultEndpointsProtocol=https;AccountName=msdnovaryvisstorageac;AccountKey=FFF;BlobEndpoint=https://msdnovaryvisstorageac.blob.core.windows.net/;TableEndpoint=https://msdnovaryvisstorageac.table.core.windows.net/;QueueEndpoint=https://msdnovaryvisstorageac.queue.core.windows.net/;FileEndpoint=https://msdnovaryvisstorageac.file.core.windows.net/",
+    "AzureWebJobsServiceBus": "MMM",
+    "AzureServiceBusQueueName": "dimsubmission"
+  }
+}
+```
+_Note 1: You only need this change if you want to run your Azure Function on your local PC_
+_Note 2: FFF is the Storage Account Key as copied from OvaryVisFnApp Azure application settings_
 
 ## Creating Azure Resources
 ### Can't find Service Bus Shared Access Policy Blade
@@ -96,6 +105,8 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
   "AllowedHosts": "*"
 }
 ```
+
+ 
 
 _Note: You only need this change if you want to run your Azure Function on your local PC_ 
 
