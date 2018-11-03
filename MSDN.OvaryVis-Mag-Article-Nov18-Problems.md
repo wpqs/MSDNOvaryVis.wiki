@@ -56,6 +56,8 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 ## Publishing the Azure Function App
 * ### File cannot be overwritten as being used by a process
 
+### FIX
+
 * Stop your Azure Function App before publishing by running the following command from the Portal as described in the article:
   * az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis 
 
