@@ -73,7 +73,8 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
 
 ## Running OvaryVisWebApp on your PC
 ### Exception the argument namespaceConnectionString is null
-###  UnauthorizedException: InvalidSignature: The token has an invalid signature.
+### UnauthorizedException: InvalidSignature: The token has an invalid signature.
+### ArgumentException: Value for the connection string parameter name 'MMM' was not found.
 
 ### FIX
 * Add the following to local.settings.json as additional items in the Values section where CCC is the shared access key from Service Bus Shared Access Policy Blade:
