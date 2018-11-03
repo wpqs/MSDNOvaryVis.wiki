@@ -77,7 +77,7 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
 ### ArgumentException: Value for the connection string parameter name 'MMM' was not found.
 
 ### FIX
-* Add the following to local.settings.json as additional items in the Values section where MM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
+* Add the following to local.settings.json as additional items in the Values section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
   * "AzureWebJobsServiceBus": "MMM",
   * "QueueName": "dimsubmission"
 
