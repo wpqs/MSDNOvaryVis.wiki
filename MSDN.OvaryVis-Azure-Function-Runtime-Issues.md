@@ -8,7 +8,7 @@ FUNCTIONS_EXTENSION_VERSION = ~1
 ``
 The Azure Function RT v2.0 is scheduled to enter production early next year, so hopefully these issues will soon be addressed.
 
-* The latest version of the Visual Studio tooling for Azure Functions insists on you having FUNCTIONS_EXTENSION_VERSION set as ~1 (or ~2, etc) before allowing you to publish. If its not set like this, then you can't publish. In earlier versions of the tooling you were simply advised to update your runtime after publishing. 
+* The latest version of the Visual Studio tooling for Azure Functions insists on you having FUNCTIONS_EXTENSION_VERSION set as ~1 (or ~2, etc) before allowing you to publish. If it's not set like this, then you can't publish! In earlier versions of the tooling you were simply advised to update your runtime after publishing. 
 
 * You can find the RT version used for your Azure Function in the Function App Settings page of the Azure Portal. At time of writing the current RT version for the MSDNOvaryVisFnApp installed in my Function App is Runtime version: 1.0.11959.0. However, the Azure team might update the RT tomorrow so my code would then run on a different version, potentially breaking it. I raised this point in the Nov 18 article.
 
