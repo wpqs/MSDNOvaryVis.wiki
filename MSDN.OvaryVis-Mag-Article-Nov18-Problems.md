@@ -7,14 +7,22 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 Add appropriate using statements at the top of the source code file:
 
 * OvaryVisWebApp Startup.cs
-  * using Microsoft.Azure.ServiceBus;
+```
+  using Microsoft.Azure.ServiceBus;
+```
 * OvaryVisWebApp HomeController.cs
-  * using Microsoft.Azure.ServiceBus;
-  * using System.Text;
+```
+  using Microsoft.Azure.ServiceBus;
+  using System.Text;
+```
 * OvaryVisFnApp OvaryVisSubmitProc.cs
-  * using Microsoft.EntityFrameworkCore;
-  * using Microsoft.Extensions.Configuration;
-  * using System.Threading.Tasks;
+```
+  using Microsoft.EntityFrameworkCore;
+  using Microsoft.Extensions.Configuration;
+  using System.Threading.Tasks;
+  using System.Linq;         //only needed for FunctionsAssemblyResolver   
+  using System.Reflection;   //only needed for FunctionsAssemblyResolver   
+```
 
 _Note: Putting the mouse cursor over a redline shows a popup menu with option "Show Potential Fixes" which can be selected to propose appropriate using statements to correct the problem_ 
 
