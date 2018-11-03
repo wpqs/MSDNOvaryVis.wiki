@@ -1,5 +1,5 @@
 You might encounter the following problems when building the MSDN.OvaryVis Mag Article Nov18 Solution:
-
+* Also see [MSDN.OvaryVis BaseProject Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-BaseProject-Problems)
 ## Project build errors or warnings
 * ### Redlines appear under statements in the source code
 
