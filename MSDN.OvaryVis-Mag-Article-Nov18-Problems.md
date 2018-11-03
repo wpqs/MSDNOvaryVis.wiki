@@ -30,8 +30,10 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 
 ### FIX
 
-1. Open Package Manager Console
-2. Install-Package Microsoft.Extensions.Configuration.EnvironmentalVariables -version 2.1.1 -project OvaryVisFnApp 
+* Open Package Manager Console and run the command
+```
+Install-Package Microsoft.Extensions.Configuration.EnvironmentVariables -version 2.1.1 -project OvaryVisFnApp 
+```
 
 * ### Cannot find AzureWebJobsServiceBus in local.settings.json
 
@@ -67,7 +69,9 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 ### FIX
 
 * Stop your Azure Function App before publishing by running the following command from the Portal as described in the article:
-  * az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis 
+```
+   az functionapp stop --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis
+ ```
 
 _Note: Sometimes you need to wait for a while before attempting to publish again._
 
