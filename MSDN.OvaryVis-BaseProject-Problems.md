@@ -27,6 +27,16 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
 3. Click 'Show Firewall Settings' to open the 'Firewalls and Virtual Networks' blade
 4. The IP address of your PC is shown near the top of the page 
 
+## Testing
+### error: access to database not permitted
+
+### FIX
+* Check that your PC's current IP address is listed in the Server Firewall Rules (see above)
+
+_Note: Your PC's IP address can change, so you need to update the firewall rules regularly_
+
+
+
 
  
   
