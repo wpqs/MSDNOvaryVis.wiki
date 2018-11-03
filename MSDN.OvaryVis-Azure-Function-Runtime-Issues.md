@@ -2,7 +2,7 @@
 
 Azure Functions are currently leading edge technology, so be prepared for a few issues when you use them. The following tips may help you resolve some of your problems.
 
-* In the Nov18 article I specified the RT version as 2.0.12050.0. Although this worked fine when I first created the code during testing shortly before publication I discovered it was no longer supported. Therefore I suggest you use the latest version of the version 1 RT instead. You can do this simply by setting FUNCTIONS_EXTENSION_VERSION as ~1 in the application settings. The Azure Function RT v2.0 is scheduled to enter production early next year, so hopefully these issues will be addressed.
+* In the Nov18 article I specified the RT version as 2.0.12050.0. Although this worked fine when I first created the function, it's now no longer supported. Therefore I suggest you use the latest version of the version 1 RT instead. You can do this simply by setting FUNCTIONS_EXTENSION_VERSION as ~1 in the application settings. The Azure Function RT v2.0 is scheduled to enter production early next year, so hopefully these issues will be addressed.
 
 * The latest version of the Visual Studio tooling for Azure Functions insists on you having FUNCTIONS_EXTENSION_VERSION set as ~1 (or ~2, etc) before allowing you to publish. If its not set like this, then you can't publish. In earlier versions of the tooling you were simply advised to update your runtime after publishing. 
 
