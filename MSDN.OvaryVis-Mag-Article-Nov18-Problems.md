@@ -7,7 +7,7 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 ### FIX
 Access rights were not set by the tooling used to create the original function for the article. However, you should select 'listen' if prompted for access rights.
 
-_Note: the Connection string setting is the name of the Azure Function App application setting variable (AzureWebJobsServiceBus), not its value. However the queue name (dimsubmission) is the actual value for the application setting variable named AzureServiceBusQueueName._
+_Note: the Connection string setting value given in this dialog box is the name of the Azure Function App application setting variable (AzureWebJobsServiceBus), not its value. However the queue name in this dialog box is the actual value  (dimsubmission) rather than the name of the application setting variable AzureServiceBusQueueName._
 
 ## Project build errors or warnings
 * ### Redlines appear under statements in the source code
