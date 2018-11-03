@@ -1,5 +1,5 @@
 # Package Dependencies
-
+When you add a package to your project not only should the core library be added, but also so should all the libraries it depends upon. Therefore 
 
 
 ## Project Files
