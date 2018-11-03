@@ -1,5 +1,12 @@
 You might encounter the following problems when building the MSDN.OvaryVis Mag Article Nov18 Solution:
 * Also see [MSDN.OvaryVis BaseProject Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-BaseProject-Problems)
+
+## Adding Azure Function - Service Bus Queue Trigger
+* ### Access rights list box appears in dialog box
+
+### FIX
+Access rights were not set by the tooling used to create the original function for the article. However, you should select 'listen' if prompted for access rights.
+
 ## Project build errors or warnings
 * ### Redlines appear under statements in the source code
 
