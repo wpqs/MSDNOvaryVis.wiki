@@ -77,10 +77,7 @@ _Note: Further details given in [Azure Function Runtime Issues](https://github.c
 ### ArgumentException: Value for the connection string parameter name 'MMM' was not found.
 
 ### FIX
-* Add the following to the OvaryVisFnApp's appsettingss.json as an addition AzureWebJobsServiceBus section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
-  * "Connection": "MMM",
-  * "QueueName": "dimsubmission"
-
+* Add the following to the OvaryVisFnApp's appsettingss.json as an additional AzureWebJobsServiceBus section where MMM is the Primary Connection String from the Service Bus Shared Access Policy Blade (see above):
 
 ```
 {
