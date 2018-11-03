@@ -1,5 +1,8 @@
 # Package Dependencies
-When you add a package to your project not only should the core library be added, but also so should all the libraries it depends upon. Therefore 
+When you use NuGet Package Manager (NPM) to add a package like Microsoft.EntityFrameworkCore.SqlServer to your project not only should the core library be added, but also so should all the libraries it depends upon. Furthermore the versions of these dependent libraries should all be compatible with the version of the core library and should not create any conflicts with other packages already in your project. Therefore after a properly constructed package has been successfully added by NPM, the code should execute without any problems. Unfortunately, not all packages are properly constructed. 
+
+The libraries added to the various projects in MSDN.OvaryVis have been tested so you shouldn't encounter any problems when running the solutions so long as you use the same versions of packages specified in the project files listed below. However, you should be aware that the library versions specified by OvaryVisFnApp.csproj in the Mag Article Nov18 only run without error due to some fix-up code added to the Run method. The problem seems to be the package Microsoft.EntityFrameworkCore.SqlServer v2.1.2 which without this code throws an exception when any of the Entity Framework methods are run. 
+
 
 
 ## Project Files
