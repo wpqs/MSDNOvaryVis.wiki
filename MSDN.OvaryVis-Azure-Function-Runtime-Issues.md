@@ -12,6 +12,6 @@ The Azure Function RT v2.0 is scheduled to enter production early next year, so 
 
 * You can find the RT version used for your Azure Function in the Function App Settings page of the Azure Portal. At time of writing the current RT version for the MSDNOvaryVisFnApp installed in my Function App is Runtime version: 1.0.11959.0. However, the Azure team might update the RT tomorrow so my code would then run on a different version, potentially breaking it. I raised this point in the Nov 18 article.
 
-* I encountered some problems after changing my RT settings. These problems went away after I deleted the Azure Function App from the portal (delete button in overview page) and recreated it using the command given in [AzureResCmds.txt](https://github.com/wpqs/MSDNOvaryVis/blob/master/MSDN.OvaryVis%20Mag%20Article%20Nov18/AzureResCmds.txt), remembering  to apply all the settings and the database connection string afterwards. If you are having problems during testing you might want to do the same.
+* I encountered some problems after changing my RT settings. These problems went away after I deleted the Azure Function App from the portal (delete button in overview page) and recreated it using the command given in [AzureResCmds.txt](https://github.com/wpqs/MSDNOvaryVis/blob/master/MSDN.OvaryVis%20Mag%20Article%20Nov18/AzureResCmds.txt). I also applied all the settings and the database connection string afterwards. If you are having problems during testing you might want to do the same.
 
 
