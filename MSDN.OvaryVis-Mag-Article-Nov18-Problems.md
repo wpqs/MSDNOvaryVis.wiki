@@ -40,8 +40,8 @@ _Note: Putting the mouse cursor over a redline shows a popup menu with option "S
   }
 }
 ```
-_Note 1: You only need this change if you want to run your Azure Function on your local PC_
-_Note 2: FFF is the Storage Account Key as copied from OvaryVisFnApp Azure application settings_
+* _Note 1: You only need this change if you want to run your Azure Function on your local PC_
+* _Note 2: FFF is the Storage Account Key as copied from OvaryVisFnApp Azure application settings_
 
 ## Creating Azure Resources
 ### Can't find Service Bus Shared Access Policy Blade
