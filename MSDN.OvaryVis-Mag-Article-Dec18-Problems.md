@@ -4,7 +4,14 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 # Not yet available
 * Scheduled to be published 1st Dec 2018
 
+## Project build errors or warnings
+* ### Redlines appear under statements in the source code
 
+### FIX
+Add appropriate using statements at the top of the source code file:
+
+* OvaryVisFnApp Server.cs
+```
 using System.Net.Http;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Azure.Management.ContainerInstance.Fluent.Models;
@@ -13,3 +20,4 @@ using Microsoft.Azure.Management.ContainerInstance.Fluent;
 using Microsoft.Azure.Management.Fluent;
 using Microsoft.Azure.Management.ResourceManager.Fluent.Authentication;
 using Microsoft.Azure.Management.ResourceManager.Fluent;
+```
