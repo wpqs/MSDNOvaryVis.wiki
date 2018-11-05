@@ -12,6 +12,8 @@ Add appropriate using statements at the top of the source code file:
 
 * OvaryVisFnApp Server.cs
 ```
+using System.Collections.Generic;
+using System.Threading.Tasks;
 using System.Net.Http;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Azure.Management.ContainerInstance.Fluent.Models;
@@ -34,4 +36,16 @@ using Microsoft.Azure.WebJobs;
 using Microsoft.Azure.WebJobs.Host;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
+```
+
+* OvaryVisFnApp OvaryVisSubmitProc.cs
+```
+using System;
+using System.Threading.Tasks;
+
+using Microsoft.Azure.WebJobs;
+using Microsoft.Azure.WebJobs.Host;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
+
 ```
