@@ -13,7 +13,7 @@ This is where you will find additional information about the projects described 
 * MSDN.OvaryVis-BaseProject
   * [Problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-BaseProject-Problems)
 
-### General problems
+## General problems
 
 * [Azure Function Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)
 * [Package Dependency Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Package-Dependency-Issues)
