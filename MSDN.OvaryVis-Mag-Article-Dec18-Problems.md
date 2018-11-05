@@ -4,6 +4,31 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 # Not yet available
 * Scheduled to be published 1st Dec 2018
 
+## OvaryVisFnApp Package Dependency issues
+* ### packages cannot be installed due to conflicting dependencies on other packages
+
+### FIX
+1. Update OvaryVisFnApp.csproj to target .NETStandard 2.0
+```
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AzureFunctionsVersion>v2</AzureFunctionsVersion>
+  </PropertyGroup>
+``` 
+2. Use the following package versions
+```
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Azure.Management.Fluent" Version="1.14.0" />
+    <PackageReference Include="Microsoft.Azure.ServiceBus" Version="3.1.0" />
+    <PackageReference Include="Microsoft.Azure.WebJobs.ServiceBus" Version="3.0.0-beta8" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="2.1.2" />
+    <PackageReference Include="Microsoft.NET.Sdk.Functions" Version="1.0.19" />
+  </ItemGroup>
+```
+3. Specify Azure Function App Runtime 2 by executing the following command from the Portal's console where  **MSDNOvaryVisFnApp** is the name of your function app and **resMSDNOvaryVis** is the name of your resource group
+```
+az functionapp config appsettings set --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis --settings 'FUNCTIONS_EXTENSION_VERSION=~2'
+```
 ## Project build errors or warnings
 * ### Redlines appear under statements in the source code
 
