@@ -8,7 +8,7 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 * ### Microsoft.Azure.ServiceBus package cannot be installed 
 
 ### FIX
-The problem arises because of conflicting dependencies on other packages. This can be resolved by changing the Target Framework, specifying particular package versions and setting the Azure Function Runtime to v2.0
+The problem arises because of conflicting dependencies on other packages. This can be resolved by changing the Target Framework, specifying particular package versions and setting the Azure Function Runtime to v2.0 s follows:
 1. Update OvaryVisFnApp.csproj to target .NETStandard 2.0
 ```
   <PropertyGroup>
