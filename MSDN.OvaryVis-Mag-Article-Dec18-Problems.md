@@ -51,4 +51,4 @@ using Microsoft.Extensions.Configuration;
 *  ### OvaryVisFnApp OvaryVisSubmitProc.cs Run() AccessRights parameter 
 
 ### FIX
-Remove the AccessRights parameter as using Microsoft.ServiceBus.Messaging is not contained in the new versions of the packages.
+Remove the AccessRights parameter as using Microsoft.ServiceBus.Messaging is not contained in the versions of the packages added to the Dec18 Solution.
