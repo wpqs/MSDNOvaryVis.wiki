@@ -65,3 +65,11 @@ using Microsoft.Extensions.Configuration;
 
 ### FIX
 Remove the AccessRights parameter as using Microsoft.ServiceBus.Messaging is not contained in the versions of the packages added to the Dec18 Solution.
+```
+public static async Task Run([ServiceBusTrigger("dimsubmission", Connection = "AzureWebJobsServiceBus")]string myQueueItem, TraceWriter log)
+{
+  ...
+}
+```
+
+
