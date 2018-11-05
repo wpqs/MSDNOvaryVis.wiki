@@ -13,6 +13,12 @@ Azure Functions are currently leading edge technology, so be prepared for a few 
 ```
 FUNCTIONS_EXTENSION_VERSION = ~1 
 ```
+
+* In the Dec18 article you should change to the latest version of the RT v2 as follows:
+```
+FUNCTIONS_EXTENSION_VERSION = ~2 
+```
+
 * You can find out more about Azure Function App RT [releases](https://github.com/Azure/azure-functions-host/releases) in the [azure functions host wiki](https://github.com/Azure/azure-functions-host/wiki/Function-Runtime-Versioning) and in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version). 
 
 * The latest version of the Visual Studio tooling for Azure Functions insists on you having FUNCTIONS_EXTENSION_VERSION set as ~1 (or ~2, etc) before allowing you to publish. If it's not set like this, then you can't publish! In earlier versions of the tooling you were simply advised to update your runtime after publishing. 
