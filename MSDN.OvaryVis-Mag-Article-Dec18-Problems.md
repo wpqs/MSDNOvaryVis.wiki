@@ -24,7 +24,14 @@ using Microsoft.Azure.Management.ResourceManager.Fluent;
 
 * OvaryVisFnApp OvaryVisMonitor.cs
 ```
+using System;
+using System.Linq;
+using System.Text;
+using System.Threading;
+using System.Threading.Tasks;
 using Microsoft.Azure.ServiceBus;
 using Microsoft.Azure.WebJobs;
 using Microsoft.Azure.WebJobs.Host;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
 ```
