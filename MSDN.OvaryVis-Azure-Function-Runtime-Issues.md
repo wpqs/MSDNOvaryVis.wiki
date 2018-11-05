@@ -7,13 +7,13 @@ Azure Functions are currently leading edge technology, so be prepared for a few 
    <TargetFramework>netstandard2.0</TargetFramework>
    <TargetFramework>net461</TargetFramework> 
 ```
-The implementation of the Nov18 article targeted .NETFramework v4.6. However, for the Dec18 article you need to update your Azure Function App to run using .NetStandard v2.0. This is due to some package dependency issues associated with adding support for ServiceBus messaging.
+* The implementation of the Nov18 article targeted .NETFramework v4.6. However, for the Dec18 article you need to update your Azure Function App to run using .NetStandard v2.0. This is due to some package dependency issues associated with adding support for ServiceBus messaging.
 
 * In the Nov18 article I specified the RT version as 2.0.12050.0. Unfortunately it's now no longer supported. Therefore I suggest you use the latest version of the version 1 RT instead. You can do this by visiting the application settings page for your Azure Function App and setting
 ```
 FUNCTIONS_EXTENSION_VERSION = ~1 
 ```
-You can find out more about Azure Function App RT [releases](https://github.com/Azure/azure-functions-host/releases) in the [azure functions host wiki](https://github.com/Azure/azure-functions-host/wiki/Function-Runtime-Versioning) and in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version). 
+* You can find out more about Azure Function App RT [releases](https://github.com/Azure/azure-functions-host/releases) in the [azure functions host wiki](https://github.com/Azure/azure-functions-host/wiki/Function-Runtime-Versioning) and in [Microsoft Docs](https://docs.microsoft.com/en-us/azure/azure-functions/set-runtime-version). 
 
 * The latest version of the Visual Studio tooling for Azure Functions insists on you having FUNCTIONS_EXTENSION_VERSION set as ~1 (or ~2, etc) before allowing you to publish. If it's not set like this, then you can't publish! In earlier versions of the tooling you were simply advised to update your runtime after publishing. 
 
