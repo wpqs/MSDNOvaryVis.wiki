@@ -5,7 +5,7 @@ You might encounter the following problems when building the MSDN.OvaryVis Mag A
 * ### Microsoft.Azure.ServiceBus package cannot be installed 
 
 ### FIX
-The problem arises because of conflicting dependencies on other packages. This can be resolved by changing the Target Framework, specifying particular package versions and setting the Azure Function Runtime to v2.0 s follows:
+The problem arises because of conflicting dependencies on other packages. This can be resolved by changing the Target Framework and setting the Azure Function Runtime to v2.0 s follows:
 1. Update OvaryVisFnApp.csproj to target .NETStandard 2.0
 ```
   <PropertyGroup>
@@ -13,17 +13,7 @@ The problem arises because of conflicting dependencies on other packages. This c
     <AzureFunctionsVersion>v2</AzureFunctionsVersion>
   </PropertyGroup>
 ``` 
-2. Use the following package versions
-```
-  <ItemGroup>
-    <PackageReference Include="Microsoft.Azure.Management.Fluent" Version="1.14.0" />
-    <PackageReference Include="Microsoft.Azure.ServiceBus" Version="3.1.0" />
-    <PackageReference Include="Microsoft.Azure.WebJobs.ServiceBus" Version="3.0.0-beta8" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="2.1.2" />
-    <PackageReference Include="Microsoft.NET.Sdk.Functions" Version="1.0.19" />
-  </ItemGroup>
-```
-3. Specify Azure Function App Runtime 2 by executing the following command from the Portal's console where  **MSDNOvaryVisFnApp** is the name of your function app and **resMSDNOvaryVis** is the name of your resource group
+2. Specify Azure Function App Runtime 2 by executing the following command from the Portal's console where  **MSDNOvaryVisFnApp** is the name of your function app and **resMSDNOvaryVis** is the name of your resource group
 ```
 az functionapp config appsettings set --name MSDNOvaryVisFnApp --resource-group resMSDNOvaryVis --settings 'FUNCTIONS_EXTENSION_VERSION=~2'
 ```
