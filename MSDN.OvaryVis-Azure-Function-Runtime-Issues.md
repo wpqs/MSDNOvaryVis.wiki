@@ -14,7 +14,7 @@ Azure Functions are currently leading edge technology, so be prepared for a few 
 FUNCTIONS_EXTENSION_VERSION = ~1 
 ```
 
-* In the Dec18 article you should change to the latest version of the RT v2 as follows:
+* In the Dec18 article requires a number of changes due to [package dependency problems](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Mag-Article-Dec18-Problems#microsoftazureservicebus-package-cannot-be-installed) so you should change to the latest version of the RT v2 as follows:
 ```
 FUNCTIONS_EXTENSION_VERSION = ~2 
 ```
