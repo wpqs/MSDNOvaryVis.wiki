@@ -8,7 +8,8 @@ You are welcome to use later versions of the packages in your project. However, 
 ## Project Files
 ### MSDN.OvaryVis Mag Article Dec18 
 Using Azure Containers to Provide an On-Demand R Server
-* (not published yet)
+* [OvaryVisWebApp.csproj](https://github.com/wpqs/MSDNOvaryVis/blob/master/MSDN.OvaryVis%20Mag%20Article%20Dec18/MSDNOvaryVis/OvaryVisWebApp/OvaryVisWebApp.csproj)
+* [OvaryVisFnApp.csproj](https://github.com/wpqs/MSDNOvaryVis/blob/master/MSDN.OvaryVis%20Mag%20Article%20Dec18/MSDNOvaryVis/OvaryVisFnApp/OvaryVisFnApp.csproj)
 ### MSDN.OvaryVis Mag Article Nov18
 Website Background Processing with Azure Service Bus Queues
 * [OvaryVisWebApp.csproj](https://github.com/wpqs/MSDNOvaryVis/blob/master/MSDN.OvaryVis%20Mag%20Article%20Nov18/MSDNOvaryVis/OvaryVisWebApp/OvaryVisWebApp.csproj)
