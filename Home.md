@@ -17,4 +17,5 @@ This is where you will find additional information about the projects described 
 
 * [Azure Function Runtime Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Azure-Function-Runtime-Issues)
 * [Package Dependency Issues](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Package-Dependency-Issues)
+* [Creating Azure Function v2 (.NET Core)](https://github.com/wpqs/MSDNOvaryVis/wiki/MSDN.OvaryVis-Creating-Azure-Fn-v2)
 
